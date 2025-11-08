@@ -9,7 +9,14 @@
 </head>
 <body>
  <header> <h1>Novembro azul</h1></header>
+    <?php 
+            if (isset($_POST['cpf'])) {
+            
+                echo "  <div class='popAp'> <h1> Voce ja fez o seu cadastro </h1> <p> Para ver o seu cadastro vai ate a pagina <a href='ConsultarCadrastro.php'> CONSULTAR CADASTRO </a></p></div>";
+            }
+        ?>
     <main>
+        
         <section>
             <form action="index.php" method="post"> 
                 
@@ -18,7 +25,7 @@
                 
                 
                 <label for="cpf" name="cpf">Digite seu CPF </label>
-                <input type="text" name="cpf" minlength="11" maxlength="11" placeholder="Coloque seu cpf " required>
+                <input type="text" name="cpf" minlength="11" maxlength="11" placeholder="xxx-xxx-xxx-xx" required>
                 <label for="idade"> Idade </label>
                 <input type="number" name="idade" required>
 
