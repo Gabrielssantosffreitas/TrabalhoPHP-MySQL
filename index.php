@@ -1,10 +1,9 @@
-//O objetivo deste trabalho é desenvolver um sistema em PHP e MySQL Workbench 
-para apoiar a Campanha Novembro Azul, que incentiva os homens a cuidarem da 
-saúde e realizarem o exame preventivo de próstata. 
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
  <meta charset="UTF-8">
+ <link rel="stylesheet" href="/css/index.css">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>Novembro azul</title>
 </head>
@@ -14,17 +13,17 @@ saúde e realizarem o exame preventivo de próstata.
         <section>
             <form action="index.php" method="post"> 
                 
+                <label for="nome" name="nome">Nome</label>
                 <input type="text" name="nome" placeholder="Coloque seu nome" required>
-                <label for="nome" name="nome">Nome</label><br><br>
                 
                 
+                <label for="cpf" name="cpf">Digite seu CPF </label>
                 <input type="text" name="cpf" minlength="11" maxlength="11" placeholder="Coloque seu cpf " required>
-                <label for="cpf" name="cpf">Digite seu CPF </label><br><br>
-
+                <label for="idade"> Idade </label>
                 <input type="number" name="idade" required>
 
+                <label for="data_preferida"> Data do atendimento </label>
                 <input type="date" name="data_preferida" required>
-                <label for="data_preferida"> Data do atendimento </label><br><br>
                 
                 <input type="submit" value="Enviar">
             </form>
@@ -36,8 +35,3 @@ saúde e realizarem o exame preventivo de próstata.
  
 </body>
 </html>
-//  sistema permite que o usuário: 
-// • Cadastre seu nome, CPF, idade e data da consulta, e que essas informações 
-sejam salvas no banco de dados MySQL Workbench; 
-• Utilize o CPF cadastrado para acessar uma segunda página com dicas de 
-prevenção e informações educativas sobre o câncer de próstata.
